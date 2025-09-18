@@ -1,0 +1,7 @@
+pageObjects\RegisterPage.class
+pageObjects\LoginPage.class
+pageObjects\BasePage.class
+testCase\TC002_RegisterTest.class
+pageObjects\HomePage.class
+TestBase\BaseClass.class
+testCase\TC001_LoginTest.class

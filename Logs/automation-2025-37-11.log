@@ -1,0 +1,12 @@
+06:19:03:118 [main] INFO  testCase.TC001_LoginTest  *** Starting TC001_LoginTest *** 
+06:19:04:047 [main] INFO  testCase.TC001_LoginTest  *** We entered into login page *** 
+06:19:05:867 [main] INFO  testCase.TC001_LoginTest  ***Login Clicked successfully *** 
+06:19:05:943 [main] INFO  testCase.TC001_LoginTest  *** Completed TC001_LoginTest *** 
+08:32:16:273 [main] INFO  testCase.TC001_LoginTest  *** Starting TC001_LoginTest *** 
+08:32:16:877 [main] INFO  testCase.TC001_LoginTest  *** We entered into login page *** 
+08:32:18:379 [main] INFO  testCase.TC001_LoginTest  ***Login Clicked successfully *** 
+08:32:18:444 [main] INFO  testCase.TC001_LoginTest  *** Completed TC001_LoginTest *** 
+08:32:46:805 [main] INFO  testCase.TC001_LoginTest  *** Starting TC001_LoginTest *** 
+08:32:47:448 [main] INFO  testCase.TC001_LoginTest  *** We entered into login page *** 
+08:32:48:846 [main] INFO  testCase.TC001_LoginTest  ***Login Clicked successfully *** 
+08:32:48:946 [main] INFO  testCase.TC001_LoginTest  *** Completed TC001_LoginTest *** 
